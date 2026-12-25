@@ -1,0 +1,36 @@
+{
+  "name": "@local/dsh-apple",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Apple fall decoration plugin for the DSH Web GUI: falling red apples, floating leaves and an apple orchard badge",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json"
+  ],
+  "icon": "./icon.svg",
+  "meta": {
+    "title": "苹果装饰 🍎",
+    "description": "在 DSH 网页里落红苹果、飘叶子，右下角放一个苹果徽章。"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ]
+    }
+  }
+}
